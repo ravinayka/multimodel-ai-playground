@@ -1,0 +1,13 @@
+streamlit
+transformers
+torch
+torchvision
+torchaudio
+openai
+pillow
+soundfile
+librosa
+sentencepiece
+accelerate
+numpy
+scipy
